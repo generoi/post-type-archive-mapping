@@ -108,8 +108,8 @@ class Enqueue {
 			$languages = icl_get_languages();
 			foreach ( $languages as $language ) {
 				$wpml_languages[] = array(
-					'value' => $language['code'],
-					'label' => $language['native_name'],
+					'value' => isset( $language['code'] ) ? $language['code'] : '',
+					'label' => isset( $language['native_name'] ) ? $language['native_name'] : '',
 				);
 			}
 		}
